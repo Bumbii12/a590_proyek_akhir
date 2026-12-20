@@ -1,0 +1,16 @@
+# Berisi koneksi Supabase + password: hanya untuk ZIP submission, jangan di-push
+metabase.db.mv.db
+
+# File yang tidak dipakai lagi
+students.db
+load_to_postgres.py
+notebook_(3).ipynb
+contoh_requirements.txt
+contoh-dashboard.jpg
+
+# Environment & cache
+venv/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
