@@ -62,6 +62,7 @@ submission
 ├── metabase.db.mv.db              # ekspor dashboard Metabase
 ├── ulfasj-dashboard1.jpg          # screenshot dashboard (bagian atas)
 ├── ulfasj-dashboard2.jpg          # screenshot dashboard (bagian bawah)
+├── ulfasj-video.mp4              # video penjelasan proyek (±5 menit)
 ├── requirements.txt
 └── README.md
 ```
