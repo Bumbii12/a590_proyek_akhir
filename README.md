@@ -130,7 +130,7 @@ streamlit run app.py
 
 Aplikasi akan terbuka di `http://localhost:8501`.
 
-Link prototype (Streamlit Community Cloud): **[ISI_LINK_STREAMLIT](https://ISI-LINK.streamlit.app)**
+Link prototype (Streamlit Community Cloud): **[https://jaya2-institut-dropout.streamlit.app/](https://jaya2-institut-dropout.streamlit.app/)**
 
 ## Conclusion
 
