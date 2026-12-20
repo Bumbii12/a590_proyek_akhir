@@ -59,8 +59,6 @@ submission
 ├── data.csv                       # dataset asli
 ├── data_cleaned.csv               # data berlabel untuk dashboard
 ├── mahasiswa_berisiko_dropout.csv # prediksi risiko mahasiswa Enrolled
-├── load_to_supabase.py            # memuat data ke Supabase (PostgreSQL) untuk Metabase
-├── metabase_queries.sql           # query seluruh chart dashboard
 ├── metabase.db.mv.db              # ekspor dashboard Metabase
 ├── ulfasj-dashboard1.jpg          # screenshot dashboard (bagian atas)
 ├── ulfasj-dashboard2.jpg          # screenshot dashboard (bagian bawah)
@@ -70,7 +68,7 @@ submission
 
 ## Business Dashboard
 
-Dashboard **"Monitoring Dropout Mahasiswa - Jaya Jaya Institut"** dibuat dengan **Metabase** dan sumber data **Supabase (PostgreSQL)** berisi tabel `students` (4.424 baris) dan `enrolled_risk` (794 baris hasil prediksi model). Data dimuat ke Supabase dengan script `load_to_supabase.py`, dan seluruh query chart tersedia di `metabase_queries.sql`. Screenshot dashboard: `ulfasj-dashboard1.jpg` dan `ulfasj-dashboard2.jpg`.
+Dashboard **"Monitoring Dropout Mahasiswa - Jaya Jaya Institut"** dibuat dengan **Metabase** dan sumber data **Supabase (PostgreSQL)** berisi tabel `students` (4.424 baris) dan `enrolled_risk` (794 baris hasil prediksi model). Data berasal dari `data_cleaned.csv` dan `mahasiswa_berisiko_dropout.csv` hasil notebook, dan setiap chart dibuat dengan *native SQL query* di Metabase. Screenshot dashboard: `ulfasj-dashboard1.jpg` dan `ulfasj-dashboard2.jpg`.
 
 Dashboard disusun mengikuti alur *data storytelling* (permulaan, pertengahan, akhir). Judul setiap chart ditulis sebagai kalimat insight, warna merah hanya dipakai untuk menyorot *dropout* atau risiko tinggi, dan jumlah sampel (n) dicantumkan di deskripsi kartu.
 
@@ -103,15 +101,6 @@ Buka `http://localhost:3000` lalu login dengan:
 - **Password:** Bosbesar12
 
 Koneksi ke database Supabase sudah tersimpan di dalam `metabase.db.mv.db`, sehingga dashboard dapat langsung ditampilkan tanpa menyiapkan database lokal.
-
-Jika ingin memuat ulang data ke project Supabase lain, isi `DATABASE_URL` dengan connection string *Session pooler* dari Supabase lalu jalankan script:
-
-```bash
-pip install -r requirements.txt
-# PowerShell
-$env:DATABASE_URL = "postgresql://postgres.<project-ref>:<password>@aws-0-<region>.pooler.supabase.com:5432/postgres"
-python load_to_supabase.py
-```
 
 ## Menjalankan Sistem Machine Learning
 
